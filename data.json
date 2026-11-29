@@ -1,7 +1,7 @@
 {
  "league": "مبعتش وإخوانه لا مكان للضعفاء",
  "gameweek": 13,
- "updated": "29‏/11‏/2026، 2:29 ص",
+ "updated": "29‏/11‏/2026، 9:42 ص",
  "sourceUrl": "https://fantasy.spl.com.sa/leagues/1393/standings/c",
  "deadline": "2026-12-03T14:35:00Z",
  "standings": [
@@ -56,8 +56,8 @@
    "lastRank": 7,
    "team": "Artifi Intelligence",
    "manager": "Mohammed Alsanbaqi",
-   "gw": 113,
-   "total": 946
+   "gw": 114,
+   "total": 947
   },
   {
    "entry": 13303,
@@ -203,7 +203,7 @@
    "pos": "مهاجم",
    "price": "12.3",
    "pts": 142,
-   "own": "52.7%",
+   "own": "52.8%",
    "goals": 16,
    "assists": 5
   },
@@ -213,7 +213,7 @@
    "pos": "مهاجم",
    "price": "12.6",
    "pts": 86,
-   "own": "24.8%",
+   "own": "24.7%",
    "goals": 9,
    "assists": 0
   },
@@ -223,7 +223,7 @@
    "pos": "خط وسط",
    "price": "7.7",
    "pts": 110,
-   "own": "31.4%",
+   "own": "31.5%",
    "goals": 8,
    "assists": 3
   },
@@ -243,7 +243,7 @@
    "pos": "مهاجم",
    "price": "10.3",
    "pts": 81,
-   "own": "25.0%",
+   "own": "25.1%",
    "goals": 7,
    "assists": 5
   },
@@ -253,7 +253,7 @@
    "pos": "مهاجم",
    "price": "7.4",
    "pts": 80,
-   "own": "26.0%",
+   "own": "25.9%",
    "goals": 7,
    "assists": 2
   },
@@ -263,7 +263,7 @@
    "pos": "مهاجم",
    "price": "6.3",
    "pts": 75,
-   "own": "14.2%",
+   "own": "14.3%",
    "goals": 7,
    "assists": 3
   },
@@ -283,7 +283,7 @@
    "pos": "خط وسط",
    "price": "9.6",
    "pts": 99,
-   "own": "12.2%",
+   "own": "12.3%",
    "goals": 6,
    "assists": 3
   },
@@ -323,7 +323,7 @@
    "pos": "مهاجم",
    "price": "4.9",
    "pts": 59,
-   "own": "32.6%",
+   "own": "32.5%",
    "goals": 6,
    "assists": 3
   },
@@ -391,7 +391,7 @@
    "name": "Bergwijn",
    "club": "الاتحاد",
    "pos": "خط وسط",
-   "price": "8.1",
+   "price": "8.0",
    "pts": 66,
    "own": "17.2%",
    "goals": 5,
@@ -401,9 +401,9 @@
    "name": "Brownhill",
    "club": "الشباب",
    "pos": "خط وسط",
-   "price": "5.7",
+   "price": "5.8",
    "pts": 86,
-   "own": "12.1%",
+   "own": "12.2%",
    "goals": 4,
    "assists": 2
   },
@@ -455,7 +455,7 @@
    "pos": "خط وسط",
    "price": "10.6",
    "pts": 84,
-   "own": "41.0%",
+   "own": "40.9%",
    "goals": 3,
    "assists": 10
   },
@@ -465,7 +465,7 @@
    "pos": "مدافع",
    "price": "5.3",
    "pts": 98,
-   "own": "26.4%",
+   "own": "26.5%",
    "goals": 0,
    "assists": 8
   },
@@ -483,7 +483,7 @@
    "name": "Summerville",
    "club": "الهلال",
    "pos": "خط وسط",
-   "price": "8.6",
+   "price": "8.5",
    "pts": 81,
    "own": "35.2%",
    "goals": 3,
@@ -515,7 +515,7 @@
    "pos": "مهاجم",
    "price": "12.3",
    "pts": 142,
-   "own": "52.7%",
+   "own": "52.8%",
    "goals": 16,
    "assists": 5
   },
@@ -535,7 +535,7 @@
    "pos": "مهاجم",
    "price": "10.3",
    "pts": 81,
-   "own": "25.0%",
+   "own": "25.1%",
    "goals": 7,
    "assists": 5
   },
@@ -644,7 +644,7 @@
    "club": "الأهلي",
    "pos": "مدافع",
    "price": "5.0",
-   "pts": 44,
+   "pts": 45,
    "own": "4.0%",
    "goals": 0,
    "assists": 4
@@ -657,7 +657,7 @@
    "pos": "مهاجم",
    "price": "12.3",
    "pts": 142,
-   "own": "52.7%",
+   "own": "52.8%",
    "goals": 16,
    "assists": 5
   },
@@ -677,7 +677,7 @@
    "pos": "خط وسط",
    "price": "7.7",
    "pts": 110,
-   "own": "31.4%",
+   "own": "31.5%",
    "goals": 8,
    "assists": 3
   },
@@ -697,7 +697,7 @@
    "pos": "خط وسط",
    "price": "9.6",
    "pts": 99,
-   "own": "12.2%",
+   "own": "12.3%",
    "goals": 6,
    "assists": 3
   },
@@ -707,7 +707,7 @@
    "pos": "مدافع",
    "price": "5.3",
    "pts": 98,
-   "own": "26.4%",
+   "own": "26.5%",
    "goals": 0,
    "assists": 8
   },
@@ -727,7 +727,7 @@
    "pos": "مهاجم",
    "price": "12.6",
    "pts": 86,
-   "own": "24.8%",
+   "own": "24.7%",
    "goals": 9,
    "assists": 0
   },
@@ -735,9 +735,9 @@
    "name": "Brownhill",
    "club": "الشباب",
    "pos": "خط وسط",
-   "price": "5.7",
+   "price": "5.8",
    "pts": 86,
-   "own": "12.1%",
+   "own": "12.2%",
    "goals": 4,
    "assists": 2
   },
@@ -757,7 +757,7 @@
    "pos": "خط وسط",
    "price": "10.6",
    "pts": 84,
-   "own": "41.0%",
+   "own": "40.9%",
    "goals": 3,
    "assists": 10
   },
@@ -785,7 +785,7 @@
    "name": "Summerville",
    "club": "الهلال",
    "pos": "خط وسط",
-   "price": "8.6",
+   "price": "8.5",
    "pts": 81,
    "own": "35.2%",
    "goals": 3,
@@ -797,7 +797,7 @@
    "pos": "مهاجم",
    "price": "10.3",
    "pts": 81,
-   "own": "25.0%",
+   "own": "25.1%",
    "goals": 7,
    "assists": 5
   },
@@ -807,7 +807,7 @@
    "pos": "مهاجم",
    "price": "7.4",
    "pts": 80,
-   "own": "26.0%",
+   "own": "25.9%",
    "goals": 7,
    "assists": 2
   },
