@@ -1,7 +1,7 @@
 {
  "league": "مبعتش وإخوانه لا مكان للضعفاء",
  "gameweek": 13,
- "updated": "29‏/11‏/2026، 9:42 ص",
+ "updated": "29‏/11‏/2026، 8:32 م",
  "sourceUrl": "https://fantasy.spl.com.sa/leagues/1393/standings/c",
  "deadline": "2026-12-03T14:35:00Z",
  "standings": [
@@ -11,8 +11,8 @@
    "lastRank": 1,
    "team": "العالمي 777",
    "manager": "ثامر محمد",
-   "gw": 141,
-   "total": 1110
+   "gw": 143,
+   "total": 1112
   },
   {
    "entry": 14191,
@@ -38,8 +38,8 @@
    "lastRank": 5,
    "team": "الصقر13",
    "manager": "Abu Riyad AS",
-   "gw": 131,
-   "total": 968
+   "gw": 135,
+   "total": 972
   },
   {
    "entry": 51585,
@@ -65,12 +65,21 @@
    "lastRank": 10,
    "team": "وائل العسيري",
    "manager": "وائل العسيري",
-   "gw": 121,
-   "total": 927
+   "gw": 128,
+   "total": 934
+  },
+  {
+   "entry": 24756,
+   "rank": 8,
+   "lastRank": 8,
+   "team": "فارس نجد",
+   "manager": "أبو محمد .",
+   "gw": 107,
+   "total": 923
   },
   {
    "entry": 40539,
-   "rank": 8,
+   "rank": 9,
    "lastRank": 6,
    "team": "Thwah",
    "manager": "عبدالرحمن الثوعي",
@@ -78,22 +87,13 @@
    "total": 922
   },
   {
-   "entry": 24756,
-   "rank": 9,
-   "lastRank": 8,
-   "team": "فارس نجد",
-   "manager": "أبو محمد .",
-   "gw": 96,
-   "total": 912
-  },
-  {
    "entry": 15463,
    "rank": 10,
    "lastRank": 9,
    "team": "ابو سهم",
    "manager": "mohannad Asiri",
-   "gw": 96,
-   "total": 909
+   "gw": 98,
+   "total": 911
   },
   {
    "entry": 52745,
@@ -101,8 +101,8 @@
    "lastRank": 12,
    "team": "Avengers",
    "manager": "Turki Mohammed",
-   "gw": 125,
-   "total": 905
+   "gw": 129,
+   "total": 909
   },
   {
    "entry": 21367,
@@ -110,8 +110,8 @@
    "lastRank": 11,
    "team": "Heroes",
    "manager": "Saeed Heroes",
-   "gw": 94,
-   "total": 883
+   "gw": 101,
+   "total": 890
   },
   {
    "entry": 12580,
@@ -132,22 +132,22 @@
    "total": 830
   },
   {
-   "entry": 15386,
-   "rank": 15,
-   "lastRank": 14,
-   "team": "☝️السعاطير☠️",
-   "manager": "MOHAMMED ASLRL",
-   "gw": 68,
-   "total": 818
-  },
-  {
    "entry": 16508,
-   "rank": 16,
+   "rank": 15,
    "lastRank": 15,
    "team": "القوة العاشرة",
    "manager": "jaber assiri",
-   "gw": 98,
-   "total": 814
+   "gw": 107,
+   "total": 823
+  },
+  {
+   "entry": 15386,
+   "rank": 16,
+   "lastRank": 14,
+   "team": "☝️السعاطير☠️",
+   "manager": "MOHAMMED ASLRL",
+   "gw": 72,
+   "total": 822
   },
   {
    "entry": 15447,
@@ -164,8 +164,8 @@
    "lastRank": 16,
    "team": "العائدون من الموت",
    "manager": "علي زايد",
-   "gw": 50,
-   "total": 754
+   "gw": 66,
+   "total": 770
   },
   {
    "entry": 85456,
@@ -173,8 +173,8 @@
    "lastRank": 18,
    "team": "المونديالي ✨",
    "manager": "احنا الملوك ASLRL",
-   "gw": 51,
-   "total": 731
+   "gw": 59,
+   "total": 739
   },
   {
    "entry": 28276,
@@ -182,8 +182,8 @@
    "lastRank": 20,
    "team": "Rayan FC",
    "manager": "rayan Sap",
-   "gw": 72,
-   "total": 716
+   "gw": 75,
+   "total": 719
   },
   {
    "entry": 21311,
@@ -191,8 +191,8 @@
    "lastRank": 21,
    "team": "ابو نوره",
    "manager": "فرحان العنزي",
-   "gw": 39,
-   "total": 680
+   "gw": 47,
+   "total": 688
   }
  ],
  "newEntries": [],
@@ -203,7 +203,7 @@
    "pos": "مهاجم",
    "price": "12.3",
    "pts": 142,
-   "own": "52.8%",
+   "own": "53.0%",
    "goals": 16,
    "assists": 5
   },
@@ -223,7 +223,7 @@
    "pos": "خط وسط",
    "price": "7.7",
    "pts": 110,
-   "own": "31.5%",
+   "own": "31.6%",
    "goals": 8,
    "assists": 3
   },
@@ -243,7 +243,7 @@
    "pos": "مهاجم",
    "price": "10.3",
    "pts": 81,
-   "own": "25.1%",
+   "own": "25.2%",
    "goals": 7,
    "assists": 5
   },
@@ -263,7 +263,7 @@
    "pos": "مهاجم",
    "price": "6.3",
    "pts": 75,
-   "own": "14.3%",
+   "own": "14.5%",
    "goals": 7,
    "assists": 3
   },
@@ -293,7 +293,7 @@
    "pos": "خط وسط",
    "price": "11.9",
    "pts": 87,
-   "own": "32.6%",
+   "own": "32.5%",
    "goals": 6,
    "assists": 6
   },
@@ -303,7 +303,7 @@
    "pos": "خط وسط",
    "price": "8.1",
    "pts": 82,
-   "own": "15.8%",
+   "own": "15.7%",
    "goals": 6,
    "assists": 3
   },
@@ -313,7 +313,7 @@
    "pos": "مهاجم",
    "price": "5.5",
    "pts": 68,
-   "own": "8.4%",
+   "own": "8.3%",
    "goals": 6,
    "assists": 2
   },
@@ -323,7 +323,7 @@
    "pos": "مهاجم",
    "price": "4.9",
    "pts": 59,
-   "own": "32.5%",
+   "own": "32.3%",
    "goals": 6,
    "assists": 3
   },
@@ -363,7 +363,7 @@
    "pos": "خط وسط",
    "price": "9.1",
    "pts": 99,
-   "own": "31.3%",
+   "own": "31.4%",
    "goals": 5,
    "assists": 5
   },
@@ -373,7 +373,7 @@
    "pos": "خط وسط",
    "price": "6.5",
    "pts": 79,
-   "own": "32.5%",
+   "own": "32.4%",
    "goals": 5,
    "assists": 4
   },
@@ -393,7 +393,7 @@
    "pos": "خط وسط",
    "price": "8.0",
    "pts": 66,
-   "own": "17.2%",
+   "own": "17.1%",
    "goals": 5,
    "assists": 3
   },
@@ -403,7 +403,7 @@
    "pos": "خط وسط",
    "price": "5.8",
    "pts": 86,
-   "own": "12.2%",
+   "own": "12.3%",
    "goals": 4,
    "assists": 2
   },
@@ -413,7 +413,7 @@
    "pos": "خط وسط",
    "price": "6.0",
    "pts": 76,
-   "own": "1.0%",
+   "own": "1.1%",
    "goals": 4,
    "assists": 1
   },
@@ -465,7 +465,7 @@
    "pos": "مدافع",
    "price": "5.3",
    "pts": 98,
-   "own": "26.5%",
+   "own": "26.7%",
    "goals": 0,
    "assists": 8
   },
@@ -475,7 +475,7 @@
    "pos": "خط وسط",
    "price": "11.9",
    "pts": 87,
-   "own": "32.6%",
+   "own": "32.5%",
    "goals": 6,
    "assists": 6
   },
@@ -485,7 +485,7 @@
    "pos": "خط وسط",
    "price": "8.5",
    "pts": 81,
-   "own": "35.2%",
+   "own": "35.0%",
    "goals": 3,
    "assists": 6
   },
@@ -515,7 +515,7 @@
    "pos": "مهاجم",
    "price": "12.3",
    "pts": 142,
-   "own": "52.8%",
+   "own": "53.0%",
    "goals": 16,
    "assists": 5
   },
@@ -525,7 +525,7 @@
    "pos": "خط وسط",
    "price": "9.1",
    "pts": 99,
-   "own": "31.3%",
+   "own": "31.4%",
    "goals": 5,
    "assists": 5
   },
@@ -535,7 +535,7 @@
    "pos": "مهاجم",
    "price": "10.3",
    "pts": 81,
-   "own": "25.1%",
+   "own": "25.2%",
    "goals": 7,
    "assists": 5
   },
@@ -575,7 +575,7 @@
    "pos": "خط وسط",
    "price": "6.5",
    "pts": 79,
-   "own": "32.5%",
+   "own": "32.4%",
    "goals": 5,
    "assists": 4
   },
@@ -657,7 +657,7 @@
    "pos": "مهاجم",
    "price": "12.3",
    "pts": 142,
-   "own": "52.8%",
+   "own": "53.0%",
    "goals": 16,
    "assists": 5
   },
@@ -677,7 +677,7 @@
    "pos": "خط وسط",
    "price": "7.7",
    "pts": 110,
-   "own": "31.5%",
+   "own": "31.6%",
    "goals": 8,
    "assists": 3
   },
@@ -687,7 +687,7 @@
    "pos": "خط وسط",
    "price": "9.1",
    "pts": 99,
-   "own": "31.3%",
+   "own": "31.4%",
    "goals": 5,
    "assists": 5
   },
@@ -707,7 +707,7 @@
    "pos": "مدافع",
    "price": "5.3",
    "pts": 98,
-   "own": "26.5%",
+   "own": "26.7%",
    "goals": 0,
    "assists": 8
   },
@@ -717,7 +717,7 @@
    "pos": "خط وسط",
    "price": "11.9",
    "pts": 87,
-   "own": "32.6%",
+   "own": "32.5%",
    "goals": 6,
    "assists": 6
   },
@@ -737,7 +737,7 @@
    "pos": "خط وسط",
    "price": "5.8",
    "pts": 86,
-   "own": "12.2%",
+   "own": "12.3%",
    "goals": 4,
    "assists": 2
   },
@@ -767,7 +767,7 @@
    "pos": "خط وسط",
    "price": "8.1",
    "pts": 82,
-   "own": "15.8%",
+   "own": "15.7%",
    "goals": 6,
    "assists": 3
   },
@@ -787,7 +787,7 @@
    "pos": "خط وسط",
    "price": "8.5",
    "pts": 81,
-   "own": "35.2%",
+   "own": "35.0%",
    "goals": 3,
    "assists": 6
   },
@@ -797,7 +797,7 @@
    "pos": "مهاجم",
    "price": "10.3",
    "pts": 81,
-   "own": "25.1%",
+   "own": "25.2%",
    "goals": 7,
    "assists": 5
   },
@@ -817,7 +817,7 @@
    "pos": "خط وسط",
    "price": "6.5",
    "pts": 79,
-   "own": "32.5%",
+   "own": "32.4%",
    "goals": 5,
    "assists": 4
   },
@@ -847,7 +847,7 @@
    "pos": "خط وسط",
    "price": "6.0",
    "pts": 76,
-   "own": "1.0%",
+   "own": "1.1%",
    "goals": 4,
    "assists": 1
   }
@@ -2234,8 +2234,8 @@
   },
   {
    "date": "الجولة 13",
-   "title": "متوسط النقاط 91 وأعلى نتيجة 203",
-   "body": "تصدّر دورينا «العالمي 777» بـ 1110 نقطة."
+   "title": "متوسط النقاط 98 وأعلى نتيجة 204",
+   "body": "تصدّر دورينا «العالمي 777» بـ 1112 نقطة."
   },
   {
    "date": "الجولة 13",
