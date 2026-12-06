@@ -1,7 +1,7 @@
 {
  "league": "مبعتش وإخوانه لا مكان للضعفاء",
  "gameweek": 14,
- "updated": "06‏/12‏/2026، 5:10 ص",
+ "updated": "06‏/12‏/2026، 2:37 م",
  "sourceUrl": "https://fantasy.spl.com.sa/leagues/1393/standings/c",
  "deadline": "2026-12-10T12:25:00Z",
  "standings": [
@@ -263,7 +263,7 @@
    "pos": "خط وسط",
    "price": "8.6",
    "pts": 65,
-   "own": "8.5%",
+   "own": "8.6%",
    "goals": 8,
    "assists": 0
   },
@@ -331,7 +331,7 @@
    "name": "Trincao",
    "club": "الأهلي",
    "pos": "خط وسط",
-   "price": "8.1",
+   "price": "8.0",
    "pts": 85,
    "own": "14.5%",
    "goals": 6,
@@ -343,7 +343,7 @@
    "pos": "مهاجم",
    "price": "4.7",
    "pts": 63,
-   "own": "30.1%",
+   "own": "30.0%",
    "goals": 6,
    "assists": 4
   },
@@ -363,7 +363,7 @@
    "pos": "مدافع",
    "price": "7.1",
    "pts": 127,
-   "own": "48.2%",
+   "own": "48.1%",
    "goals": 5,
    "assists": 4
   },
@@ -423,7 +423,7 @@
    "pos": "خط وسط",
    "price": "5.9",
    "pts": 94,
-   "own": "15.2%",
+   "own": "15.3%",
    "goals": 4,
    "assists": 2
   },
@@ -441,7 +441,7 @@
    "name": "Moura",
    "club": "الفيحاء",
    "pos": "خط وسط",
-   "price": "5.1",
+   "price": "5.2",
    "pts": 73,
    "own": "4.6%",
    "goals": 4,
@@ -465,7 +465,7 @@
    "pos": "مدافع",
    "price": "5.5",
    "pts": 106,
-   "own": "29.9%",
+   "own": "30.0%",
    "goals": 0,
    "assists": 8
   },
@@ -505,7 +505,7 @@
    "pos": "خط وسط",
    "price": "8.5",
    "pts": 81,
-   "own": "26.6%",
+   "own": "26.5%",
    "goals": 3,
    "assists": 6
   },
@@ -575,7 +575,7 @@
    "pos": "مدافع",
    "price": "7.1",
    "pts": 127,
-   "own": "48.2%",
+   "own": "48.1%",
    "goals": 5,
    "assists": 4
   },
@@ -625,7 +625,7 @@
    "pos": "مهاجم",
    "price": "4.7",
    "pts": 63,
-   "own": "30.1%",
+   "own": "30.0%",
    "goals": 6,
    "assists": 4
   },
@@ -667,7 +667,7 @@
    "pos": "مدافع",
    "price": "7.1",
    "pts": 127,
-   "own": "48.2%",
+   "own": "48.1%",
    "goals": 5,
    "assists": 4
   },
@@ -697,7 +697,7 @@
    "pos": "مدافع",
    "price": "5.5",
    "pts": 106,
-   "own": "29.9%",
+   "own": "30.0%",
    "goals": 0,
    "assists": 8
   },
@@ -727,7 +727,7 @@
    "pos": "خط وسط",
    "price": "5.9",
    "pts": 94,
-   "own": "15.2%",
+   "own": "15.3%",
    "goals": 4,
    "assists": 2
   },
@@ -805,7 +805,7 @@
    "name": "Trincao",
    "club": "الأهلي",
    "pos": "خط وسط",
-   "price": "8.1",
+   "price": "8.0",
    "pts": 85,
    "own": "14.5%",
    "goals": 6,
@@ -845,7 +845,7 @@
    "name": "Casteels",
    "club": "القـادسيـة",
    "pos": "حارس المرمي",
-   "price": "5.6",
+   "price": "5.7",
    "pts": 82,
    "own": "9.9%",
    "goals": 0,
@@ -1484,6 +1484,20 @@
    "back": "0% جاهزية"
   },
   {
+   "name": "Mensah",
+   "club": "الرياض",
+   "status": "ban",
+   "detail": "موقوف عن الجولة ال15",
+   "back": "0% جاهزية"
+  },
+  {
+   "name": "Al Abdulwahed",
+   "club": "الفتح",
+   "status": "ban",
+   "detail": "موقوف عن الجولة ال15",
+   "back": "0% جاهزية"
+  },
+  {
    "name": "M. Al Shamat",
    "club": "القـادسيـة",
    "status": "ban",
@@ -1596,6 +1610,13 @@
    "back": "50% جاهزية"
   },
   {
+   "name": "Trezeguet",
+   "club": "الرياض",
+   "status": "doubt",
+   "detail": "مشكوك في مشاركته",
+   "back": "50% جاهزية"
+  },
+  {
    "name": "Saadane",
    "club": "الفتح",
    "status": "doubt",
@@ -1639,6 +1660,13 @@
   },
   {
    "name": "Oliveira",
+   "club": "الفيحاء",
+   "status": "doubt",
+   "detail": "مشكوك في مشاركته",
+   "back": "50% جاهزية"
+  },
+  {
+   "name": "Souza",
    "club": "الفيحاء",
    "status": "doubt",
    "detail": "مشكوك في مشاركته",
@@ -2296,8 +2324,8 @@
   },
   {
    "date": "إيقافات",
-   "title": "3 لاعبين موقوفين",
-   "body": "Basaam (التعاون)، Camara (الخلود)، M. Al Shamat (القـادسيـة)."
+   "title": "5 لاعبين موقوفين",
+   "body": "Basaam (التعاون)، Camara (الخلود)، Mensah (الرياض)، Al Abdulwahed (الفتح)، M. Al Shamat (القـادسيـة)."
   }
  ]
 }
