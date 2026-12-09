@@ -1,7 +1,7 @@
 {
  "league": "مبعتش وإخوانه لا مكان للضعفاء",
  "gameweek": 14,
- "updated": "08‏/12‏/2026، 8:57 م",
+ "updated": "09‏/12‏/2026، 6:33 ص",
  "sourceUrl": "https://fantasy.spl.com.sa/leagues/1393/standings/c",
  "deadline": "2026-12-10T12:25:00Z",
  "standings": [
@@ -261,9 +261,9 @@
    "name": "Martinelli",
    "club": "الهلال",
    "pos": "خط وسط",
-   "price": "8.6",
+   "price": "8.7",
    "pts": 65,
-   "own": "9.0%",
+   "own": "9.1%",
    "goals": 8,
    "assists": 0
   },
@@ -273,7 +273,7 @@
    "pos": "مهاجم",
    "price": "7.2",
    "pts": 82,
-   "own": "24.5%",
+   "own": "24.4%",
    "goals": 7,
    "assists": 2
   },
@@ -333,7 +333,7 @@
    "pos": "خط وسط",
    "price": "8.0",
    "pts": 85,
-   "own": "14.2%",
+   "own": "14.1%",
    "goals": 6,
    "assists": 3
   },
@@ -363,7 +363,7 @@
    "pos": "مدافع",
    "price": "7.1",
    "pts": 127,
-   "own": "47.4%",
+   "own": "47.3%",
    "goals": 5,
    "assists": 4
   },
@@ -373,7 +373,7 @@
    "pos": "خط وسط",
    "price": "9.1",
    "pts": 109,
-   "own": "33.9%",
+   "own": "34.0%",
    "goals": 5,
    "assists": 6
   },
@@ -423,7 +423,7 @@
    "pos": "خط وسط",
    "price": "5.9",
    "pts": 94,
-   "own": "15.6%",
+   "own": "15.7%",
    "goals": 4,
    "assists": 2
   },
@@ -465,7 +465,7 @@
    "pos": "مدافع",
    "price": "5.5",
    "pts": 106,
-   "own": "30.5%",
+   "own": "30.6%",
    "goals": 0,
    "assists": 8
   },
@@ -475,7 +475,7 @@
    "pos": "خط وسط",
    "price": "9.1",
    "pts": 109,
-   "own": "33.9%",
+   "own": "34.0%",
    "goals": 5,
    "assists": 6
   },
@@ -503,9 +503,9 @@
    "name": "Summerville",
    "club": "الهلال",
    "pos": "خط وسط",
-   "price": "8.5",
+   "price": "8.4",
    "pts": 81,
-   "own": "25.9%",
+   "own": "25.8%",
    "goals": 3,
    "assists": 6
   },
@@ -575,7 +575,7 @@
    "pos": "مدافع",
    "price": "7.1",
    "pts": 127,
-   "own": "47.4%",
+   "own": "47.3%",
    "goals": 5,
    "assists": 4
   },
@@ -613,7 +613,7 @@
    "name": "Bonsu Baah",
    "club": "القـادسيـة",
    "pos": "خط وسط",
-   "price": "6.4",
+   "price": "6.3",
    "pts": 66,
    "own": "3.5%",
    "goals": 1,
@@ -667,7 +667,7 @@
    "pos": "مدافع",
    "price": "7.1",
    "pts": 127,
-   "own": "47.4%",
+   "own": "47.3%",
    "goals": 5,
    "assists": 4
   },
@@ -687,7 +687,7 @@
    "pos": "خط وسط",
    "price": "9.1",
    "pts": 109,
-   "own": "33.9%",
+   "own": "34.0%",
    "goals": 5,
    "assists": 6
   },
@@ -697,7 +697,7 @@
    "pos": "مدافع",
    "price": "5.5",
    "pts": 106,
-   "own": "30.5%",
+   "own": "30.6%",
    "goals": 0,
    "assists": 8
   },
@@ -737,7 +737,7 @@
    "pos": "خط وسط",
    "price": "5.9",
    "pts": 94,
-   "own": "15.6%",
+   "own": "15.7%",
    "goals": 4,
    "assists": 2
   },
@@ -787,7 +787,7 @@
    "pos": "مدافع",
    "price": "5.0",
    "pts": 87,
-   "own": "15.2%",
+   "own": "15.3%",
    "goals": 2,
    "assists": 1
   },
@@ -807,7 +807,7 @@
    "pos": "خط وسط",
    "price": "8.0",
    "pts": 85,
-   "own": "14.2%",
+   "own": "14.1%",
    "goals": 6,
    "assists": 3
   },
@@ -1575,13 +1575,6 @@
    "back": "50% جاهزية"
   },
   {
-   "name": "Baattia",
-   "club": "الأهلي",
-   "status": "doubt",
-   "detail": "مشكوك في مشاركته",
-   "back": "50% جاهزية"
-  },
-  {
    "name": "Rashad",
    "club": "التعاون",
    "status": "doubt",
@@ -1716,13 +1709,6 @@
   },
   {
    "name": "R. Al Najjar",
-   "club": "النصر",
-   "status": "doubt",
-   "detail": "مشكوك في مشاركته",
-   "back": "50% جاهزية"
-  },
-  {
-   "name": "Aman",
    "club": "النصر",
    "status": "doubt",
    "detail": "مشكوك في مشاركته",
