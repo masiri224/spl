@@ -1,7 +1,7 @@
 {
  "league": "مبعتش وإخوانه لا مكان للضعفاء",
  "gameweek": 16,
- "updated": "18‏/12‏/2026، 8:33 م",
+ "updated": "19‏/12‏/2026، 12:45 ص",
  "sourceUrl": "https://fantasy.spl.com.sa/leagues/1393/standings/c",
  "deadline": "2026-12-31T13:05:00Z",
  "standings": [
@@ -203,7 +203,7 @@
    "pos": "مهاجم",
    "price": "12.4",
    "pts": 173,
-   "own": "54.0%",
+   "own": "53.9%",
    "goals": 20,
    "assists": 5
   },
@@ -223,7 +223,7 @@
    "pos": "مهاجم",
    "price": "8.4",
    "pts": 101,
-   "own": "9.3%",
+   "own": "9.4%",
    "goals": 12,
    "assists": 1
   },
@@ -233,7 +233,7 @@
    "pos": "مهاجم",
    "price": "10.6",
    "pts": 104,
-   "own": "31.4%",
+   "own": "31.3%",
    "goals": 10,
    "assists": 6
   },
@@ -243,7 +243,7 @@
    "pos": "مهاجم",
    "price": "6.3",
    "pts": 102,
-   "own": "15.4%",
+   "own": "15.5%",
    "goals": 10,
    "assists": 3
   },
@@ -263,7 +263,7 @@
    "pos": "مهاجم",
    "price": "5.6",
    "pts": 93,
-   "own": "9.0%",
+   "own": "9.1%",
    "goals": 9,
    "assists": 2
   },
@@ -323,7 +323,7 @@
    "pos": "مهاجم",
    "price": "7.3",
    "pts": 89,
-   "own": "5.9%",
+   "own": "6.0%",
    "goals": 7,
    "assists": 3
   },
@@ -495,7 +495,7 @@
    "pos": "مهاجم",
    "price": "10.6",
    "pts": 104,
-   "own": "31.4%",
+   "own": "31.3%",
    "goals": 10,
    "assists": 6
   },
@@ -565,7 +565,7 @@
    "pos": "مهاجم",
    "price": "12.4",
    "pts": 173,
-   "own": "54.0%",
+   "own": "53.9%",
    "goals": 20,
    "assists": 5
   },
@@ -657,7 +657,7 @@
    "pos": "مهاجم",
    "price": "12.4",
    "pts": 173,
-   "own": "54.0%",
+   "own": "53.9%",
    "goals": 20,
    "assists": 5
   },
@@ -757,7 +757,7 @@
    "pos": "مهاجم",
    "price": "10.6",
    "pts": 104,
-   "own": "31.4%",
+   "own": "31.3%",
    "goals": 10,
    "assists": 6
   },
@@ -767,7 +767,7 @@
    "pos": "مهاجم",
    "price": "6.3",
    "pts": 102,
-   "own": "15.4%",
+   "own": "15.5%",
    "goals": 10,
    "assists": 3
   },
@@ -777,7 +777,7 @@
    "pos": "مهاجم",
    "price": "8.4",
    "pts": 101,
-   "own": "9.3%",
+   "own": "9.4%",
    "goals": 12,
    "assists": 1
   },
@@ -807,7 +807,7 @@
    "pos": "حارس المرمي",
    "price": "5.2",
    "pts": 97,
-   "own": "21.7%",
+   "own": "21.8%",
    "goals": 0,
    "assists": 0
   },
@@ -847,7 +847,7 @@
    "pos": "مهاجم",
    "price": "5.6",
    "pts": 93,
-   "own": "9.0%",
+   "own": "9.1%",
    "goals": 9,
    "assists": 2
   }
@@ -1477,17 +1477,31 @@
    "back": "0% جاهزية"
   },
   {
-   "name": "Crespo",
-   "club": "الخليج",
+   "name": "F. Al Ghamdi",
+   "club": "التعاون",
    "status": "ban",
-   "detail": "موقوف عن الجولة الـ16",
+   "detail": "موقوف عن الجولة الـ17",
    "back": "0% جاهزية"
   },
   {
-   "name": "Mascarell",
+   "name": "Basaam",
+   "club": "التعاون",
+   "status": "ban",
+   "detail": "موقوف عن الجولة الـ17",
+   "back": "0% جاهزية"
+  },
+  {
+   "name": "M. Kanaba",
    "club": "الخليج",
    "status": "ban",
-   "detail": "موقوف عن الجولة الـ16",
+   "detail": "موقوف عن الجولة الـ17",
+   "back": "0% جاهزية"
+  },
+  {
+   "name": "E. Millot",
+   "club": "الدرعية",
+   "status": "ban",
+   "detail": "موقوف عن الجولة الـ17",
    "back": "0% جاهزية"
   },
   {
@@ -1589,6 +1603,13 @@
    "back": "50% جاهزية"
   },
   {
+   "name": "El Bahraoui",
+   "club": "التعاون",
+   "status": "doubt",
+   "detail": "مشكوك في مشاركته",
+   "back": "50% جاهزية"
+  },
+  {
    "name": "Hindi",
    "club": "التعاون",
    "status": "doubt",
@@ -1660,6 +1681,20 @@
   },
   {
    "name": "Pacheco",
+   "club": "الفيصلي",
+   "status": "doubt",
+   "detail": "مشكوك في مشاركته",
+   "back": "50% جاهزية"
+  },
+  {
+   "name": "Girotto",
+   "club": "الفيصلي",
+   "status": "doubt",
+   "detail": "مشكوك في مشاركته",
+   "back": "50% جاهزية"
+  },
+  {
+   "name": "Bassogog",
    "club": "الفيصلي",
    "status": "doubt",
    "detail": "مشكوك في مشاركته",
@@ -2317,8 +2352,8 @@
   },
   {
    "date": "إيقافات",
-   "title": "7 لاعبين موقوفين",
-   "body": "Lopy (الاتحاد)، Toney (الأهلي)، Crespo (الخليج)، Mascarell (الخليج)، Trezeguet (الرياض)، Al Abdulwahed (الفتح)، M. Al Qahtani (القـادسيـة)."
+   "title": "9 لاعبين موقوفين",
+   "body": "Lopy (الاتحاد)، Toney (الأهلي)، F. Al Ghamdi (التعاون)، Basaam (التعاون)، M. Kanaba (الخليج)، E. Millot (الدرعية)، Trezeguet (الرياض)، Al Abdulwahed (الفتح)، M. Al Qahtani (القـادسيـة)."
   }
  ]
 }
