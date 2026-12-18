@@ -1,7 +1,7 @@
 {
  "league": "مبعتش وإخوانه لا مكان للضعفاء",
  "gameweek": 16,
- "updated": "18‏/12‏/2026، 3:19 ص",
+ "updated": "18‏/12‏/2026، 12:19 م",
  "sourceUrl": "https://fantasy.spl.com.sa/leagues/1393/standings/c",
  "deadline": "2026-12-31T13:05:00Z",
  "standings": [
@@ -203,7 +203,7 @@
    "pos": "مهاجم",
    "price": "12.4",
    "pts": 173,
-   "own": "54.2%",
+   "own": "54.1%",
    "goals": 20,
    "assists": 5
   },
@@ -223,7 +223,7 @@
    "pos": "مهاجم",
    "price": "8.4",
    "pts": 101,
-   "own": "9.2%",
+   "own": "9.3%",
    "goals": 12,
    "assists": 1
   },
@@ -413,7 +413,7 @@
    "pos": "خط وسط",
    "price": "6.4",
    "pts": 94,
-   "own": "27.9%",
+   "own": "27.8%",
    "goals": 5,
    "assists": 6
   },
@@ -505,7 +505,7 @@
    "pos": "خط وسط",
    "price": "6.4",
    "pts": 94,
-   "own": "27.9%",
+   "own": "27.8%",
    "goals": 5,
    "assists": 6
   },
@@ -513,7 +513,7 @@
    "name": "Batna",
    "club": "الفتح",
    "pos": "خط وسط",
-   "price": "7.4",
+   "price": "7.5",
    "pts": 93,
    "own": "8.3%",
    "goals": 4,
@@ -565,7 +565,7 @@
    "pos": "مهاجم",
    "price": "12.4",
    "pts": 173,
-   "own": "54.2%",
+   "own": "54.1%",
    "goals": 20,
    "assists": 5
   },
@@ -657,7 +657,7 @@
    "pos": "مهاجم",
    "price": "12.4",
    "pts": 173,
-   "own": "54.2%",
+   "own": "54.1%",
    "goals": 20,
    "assists": 5
   },
@@ -777,7 +777,7 @@
    "pos": "مهاجم",
    "price": "8.4",
    "pts": 101,
-   "own": "9.2%",
+   "own": "9.3%",
    "goals": 12,
    "assists": 1
   },
@@ -817,7 +817,7 @@
    "pos": "خط وسط",
    "price": "6.4",
    "pts": 94,
-   "own": "27.9%",
+   "own": "27.8%",
    "goals": 5,
    "assists": 6
   },
@@ -825,7 +825,7 @@
    "name": "Batna",
    "club": "الفتح",
    "pos": "خط وسط",
-   "price": "7.4",
+   "price": "7.5",
    "pts": 93,
    "own": "8.3%",
    "goals": 4,
@@ -1513,6 +1513,13 @@
   },
   {
    "name": "M. Borrell",
+   "club": "أبها",
+   "status": "doubt",
+   "detail": "مشكوك في مشاركته",
+   "back": "50% جاهزية"
+  },
+  {
+   "name": "Al Fahad",
    "club": "أبها",
    "status": "doubt",
    "detail": "مشكوك في مشاركته",
