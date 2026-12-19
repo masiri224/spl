@@ -1,7 +1,7 @@
 {
  "league": "مبعتش وإخوانه لا مكان للضعفاء",
  "gameweek": 16,
- "updated": "19‏/12‏/2026، 7:48 م",
+ "updated": "20‏/12‏/2026، 12:02 ص",
  "sourceUrl": "https://fantasy.spl.com.sa/leagues/1393/standings/c",
  "deadline": "2026-12-31T13:05:00Z",
  "standings": [
@@ -465,7 +465,7 @@
    "pos": "مدافع",
    "price": "5.7",
    "pts": 126,
-   "own": "34.8%",
+   "own": "34.9%",
    "goals": 0,
    "assists": 9
   },
@@ -515,7 +515,7 @@
    "pos": "خط وسط",
    "price": "7.5",
    "pts": 93,
-   "own": "8.3%",
+   "own": "8.4%",
    "goals": 4,
    "assists": 6
   },
@@ -545,7 +545,7 @@
    "pos": "خط وسط",
    "price": "8.9",
    "pts": 80,
-   "own": "7.7%",
+   "own": "7.6%",
    "goals": 3,
    "assists": 6
   },
@@ -687,7 +687,7 @@
    "pos": "مدافع",
    "price": "5.7",
    "pts": 126,
-   "own": "34.8%",
+   "own": "34.9%",
    "goals": 0,
    "assists": 9
   },
@@ -837,7 +837,7 @@
    "pos": "خط وسط",
    "price": "7.5",
    "pts": 93,
-   "own": "8.3%",
+   "own": "8.4%",
    "goals": 4,
    "assists": 6
   },
@@ -1337,20 +1337,6 @@
    "back": "0% جاهزية"
   },
   {
-   "name": "Bonsu Baah",
-   "club": "القـادسيـة",
-   "status": "out",
-   "detail": "إصابة عضلية - العودة المتوقعة: منتصف يناير",
-   "back": "0% جاهزية"
-  },
-  {
-   "name": "A. Hazazi",
-   "club": "القـادسيـة",
-   "status": "out",
-   "detail": "إصابة عضلية – العودة المتوقعة: غير معروف",
-   "back": "0% جاهزية"
-  },
-  {
    "name": "A. Al Mutairi",
    "club": "القـادسيـة",
    "status": "out",
@@ -1701,21 +1687,7 @@
    "back": "50% جاهزية"
   },
   {
-   "name": "J. Thakri",
-   "club": "القـادسيـة",
-   "status": "doubt",
-   "detail": "مشكوك في مشاركته",
-   "back": "50% جاهزية"
-  },
-  {
    "name": "Nandez",
-   "club": "القـادسيـة",
-   "status": "doubt",
-   "detail": "مشكوك في مشاركته",
-   "back": "50% جاهزية"
-  },
-  {
-   "name": "Diabate",
    "club": "القـادسيـة",
    "status": "doubt",
    "detail": "مشكوك في مشاركته",
@@ -2347,7 +2319,7 @@
   },
   {
    "date": "إصابات",
-   "title": "87 لاعباً خارج الحسابات بالإصابة",
+   "title": "85 لاعباً خارج الحسابات بالإصابة",
    "body": "Gaari (أبها)، Al Sayyali (أبها)، Hazazi (الاتحاد)، Al Rashidi (الاتحاد)، Y. Al Jaber (الاتحاد)، A. Hazazi (الاتحاد)."
   },
   {
