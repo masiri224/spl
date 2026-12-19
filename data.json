@@ -1,7 +1,7 @@
 {
  "league": "مبعتش وإخوانه لا مكان للضعفاء",
  "gameweek": 16,
- "updated": "19‏/12‏/2026، 12:45 ص",
+ "updated": "19‏/12‏/2026، 7:38 ص",
  "sourceUrl": "https://fantasy.spl.com.sa/leagues/1393/standings/c",
  "deadline": "2026-12-31T13:05:00Z",
  "standings": [
@@ -38,34 +38,34 @@
    "lastRank": 5,
    "team": "Artifi Intelligence",
    "manager": "Mohammed Alsanbaqi",
-   "gw": 79,
-   "total": 1191
+   "gw": 78,
+   "total": 1190
+  },
+  {
+   "entry": 51585,
+   "rank": 5,
+   "lastRank": 4,
+   "team": "R3D",
+   "manager": "Osama S",
+   "gw": 35,
+   "total": 1145
   },
   {
    "entry": 23288,
-   "rank": 5,
+   "rank": 6,
    "lastRank": 6,
    "team": "الصقر13",
    "manager": "Abu Riyad AS",
-   "gw": 45,
-   "total": 1146
+   "gw": 44,
+   "total": 1145
   },
   {
    "entry": 40539,
-   "rank": 6,
+   "rank": 7,
    "lastRank": 8,
    "team": "Thwah",
    "manager": "عبدالرحمن الثوعي",
    "gw": 77,
-   "total": 1144
-  },
-  {
-   "entry": 51585,
-   "rank": 7,
-   "lastRank": 4,
-   "team": "R3D",
-   "manager": "Osama S",
-   "gw": 34,
    "total": 1144
   },
   {
@@ -92,8 +92,8 @@
    "lastRank": 10,
    "team": "ابو سهم",
    "manager": "mohannad Asiri",
-   "gw": 47,
-   "total": 1088
+   "gw": 48,
+   "total": 1089
   },
   {
    "entry": 52745,
@@ -155,8 +155,8 @@
    "lastRank": 18,
    "team": "Sharahili",
    "manager": "Sharahili Sharahili",
-   "gw": 86,
-   "total": 995
+   "gw": 87,
+   "total": 996
   },
   {
    "entry": 45075,
@@ -262,7 +262,7 @@
    "club": "الفيصلي",
    "pos": "مهاجم",
    "price": "5.6",
-   "pts": 93,
+   "pts": 92,
    "own": "9.1%",
    "goals": 9,
    "assists": 2
@@ -322,7 +322,7 @@
    "club": "الدرعية",
    "pos": "مهاجم",
    "price": "7.3",
-   "pts": 89,
+   "pts": 88,
    "own": "6.0%",
    "goals": 7,
    "assists": 3
@@ -351,9 +351,9 @@
    "name": "Samu",
    "club": "النصر",
    "pos": "خط وسط",
-   "price": "6.1",
+   "price": "6.2",
    "pts": 106,
-   "own": "3.6%",
+   "own": "3.7%",
    "goals": 6,
    "assists": 2
   },
@@ -735,9 +735,9 @@
    "name": "Samu",
    "club": "النصر",
    "pos": "خط وسط",
-   "price": "6.1",
+   "price": "6.2",
    "pts": 106,
-   "own": "3.6%",
+   "own": "3.7%",
    "goals": 6,
    "assists": 2
   },
@@ -842,14 +842,14 @@
    "assists": 6
   },
   {
-   "name": "A. Mendy",
+   "name": "Girotto",
    "club": "الفيصلي",
-   "pos": "مهاجم",
-   "price": "5.6",
+   "pos": "مدافع",
+   "price": "4.8",
    "pts": 93,
-   "own": "9.1%",
-   "goals": 9,
-   "assists": 2
+   "own": "12.1%",
+   "goals": 2,
+   "assists": 1
   }
  ],
  "injuries": [
@@ -2332,7 +2332,7 @@
   },
   {
    "date": "الجولة 16",
-   "title": "متوسط النقاط 70 وأعلى نتيجة 166",
+   "title": "متوسط النقاط 70 وأعلى نتيجة 165",
    "body": "تصدّر دورينا «العالمي 777» بـ 1383 نقطة."
   },
   {
