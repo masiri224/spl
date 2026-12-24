@@ -1,7 +1,7 @@
 {
  "league": "مبعتش وإخوانه لا مكان للضعفاء",
  "gameweek": 16,
- "updated": "24‏/12‏/2026، 4:15 ص",
+ "updated": "24‏/12‏/2026، 12:58 م",
  "sourceUrl": "https://fantasy.spl.com.sa/leagues/1393/standings/c",
  "deadline": "2026-12-31T13:05:00Z",
  "standings": [
@@ -303,7 +303,7 @@
    "pos": "خط وسط",
    "price": "7.7",
    "pts": 117,
-   "own": "32.2%",
+   "own": "32.3%",
    "goals": 8,
    "assists": 3
   },
@@ -403,7 +403,7 @@
    "pos": "مدافع",
    "price": "7.0",
    "pts": 130,
-   "own": "45.8%",
+   "own": "45.9%",
    "goals": 5,
    "assists": 4
   },
@@ -635,7 +635,7 @@
    "pos": "خط وسط",
    "price": "5.9",
    "pts": 65,
-   "own": "3.0%",
+   "own": "2.9%",
    "goals": 3,
    "assists": 5
   },
@@ -677,7 +677,7 @@
    "pos": "مدافع",
    "price": "7.0",
    "pts": 130,
-   "own": "45.8%",
+   "own": "45.9%",
    "goals": 5,
    "assists": 4
   },
@@ -727,7 +727,7 @@
    "pos": "خط وسط",
    "price": "7.7",
    "pts": 117,
-   "own": "32.2%",
+   "own": "32.3%",
    "goals": 8,
    "assists": 3
   },
@@ -1554,6 +1554,13 @@
    "back": "50% جاهزية"
   },
   {
+   "name": "Bondarenko",
+   "club": "الأهلي",
+   "status": "doubt",
+   "detail": "مشكوك في مشاركته",
+   "back": "50% جاهزية"
+  },
+  {
    "name": "Rashad",
    "club": "التعاون",
    "status": "doubt",
@@ -1673,7 +1680,42 @@
    "back": "50% جاهزية"
   },
   {
+   "name": "Ângelo",
+   "club": "النصر",
+   "status": "doubt",
+   "detail": "مشكوك في مشاركته",
+   "back": "50% جاهزية"
+  },
+  {
    "name": "A. Al Amri",
+   "club": "النصر",
+   "status": "doubt",
+   "detail": "مشكوك في مشاركته",
+   "back": "50% جاهزية"
+  },
+  {
+   "name": "Boushal",
+   "club": "النصر",
+   "status": "doubt",
+   "detail": "مشكوك في مشاركته",
+   "back": "50% جاهزية"
+  },
+  {
+   "name": "S. Al Nasser",
+   "club": "النصر",
+   "status": "doubt",
+   "detail": "مشكوك في مشاركته",
+   "back": "50% جاهزية"
+  },
+  {
+   "name": "N. Al Sharari",
+   "club": "النصر",
+   "status": "doubt",
+   "detail": "مشكوك في مشاركته",
+   "back": "50% جاهزية"
+  },
+  {
+   "name": "Al Najdi",
    "club": "النصر",
    "status": "doubt",
    "detail": "مشكوك في مشاركته",
