@@ -1,7 +1,7 @@
 {
  "league": "مبعتش وإخوانه لا مكان للضعفاء",
  "gameweek": 17,
- "updated": "31‏/12‏/2026، 5:09 م",
+ "updated": "01‏/01‏/2027، 12:15 ص",
  "sourceUrl": "https://fantasy.spl.com.sa/leagues/1393/standings/c",
  "deadline": "2027-01-07T13:30:00Z",
  "standings": [
@@ -11,8 +11,8 @@
    "lastRank": 1,
    "team": "العالمي 777",
    "manager": "ثامر محمد",
-   "gw": 0,
-   "total": 1464
+   "gw": 10,
+   "total": 1474
   },
   {
    "entry": 56753,
@@ -20,8 +20,8 @@
    "lastRank": 2,
    "team": "Homoud city",
    "manager": "Abu Abra",
-   "gw": 0,
-   "total": 1301
+   "gw": 6,
+   "total": 1307
   },
   {
    "entry": 14191,
@@ -29,8 +29,8 @@
    "lastRank": 3,
    "team": "False Nine",
    "manager": "محمد علي",
-   "gw": 1,
-   "total": 1262
+   "gw": 11,
+   "total": 1272
   },
   {
    "entry": 22969,
@@ -38,8 +38,8 @@
    "lastRank": 4,
    "team": "Artifi Intelligence",
    "manager": "Mohammed Alsanbaqi",
-   "gw": 1,
-   "total": 1230
+   "gw": 4,
+   "total": 1233
   },
   {
    "entry": 51585,
@@ -47,8 +47,8 @@
    "lastRank": 5,
    "team": "R3D",
    "manager": "Osama S",
-   "gw": 0,
-   "total": 1185
+   "gw": 12,
+   "total": 1197
   },
   {
    "entry": 23288,
@@ -56,8 +56,8 @@
    "lastRank": 6,
    "team": "الصقر13",
    "manager": "Abu Riyad AS",
-   "gw": 0,
-   "total": 1181
+   "gw": 1,
+   "total": 1182
   },
   {
    "entry": 40539,
@@ -65,26 +65,26 @@
    "lastRank": 7,
    "team": "Thwah",
    "manager": "عبدالرحمن الثوعي",
-   "gw": 0,
-   "total": 1175
-  },
-  {
-   "entry": 13303,
-   "rank": 8,
-   "lastRank": 8,
-   "team": "وائل العسيري",
-   "manager": "وائل العسيري",
-   "gw": 0,
-   "total": 1162
+   "gw": 2,
+   "total": 1177
   },
   {
    "entry": 24756,
-   "rank": 9,
+   "rank": 8,
    "lastRank": 10,
    "team": "فارس نجد",
    "manager": "أبو محمد .",
+   "gw": 35,
+   "total": 1174
+  },
+  {
+   "entry": 13303,
+   "rank": 9,
+   "lastRank": 8,
+   "team": "وائل العسيري",
+   "manager": "وائل العسيري",
    "gw": 5,
-   "total": 1144
+   "total": 1167
   },
   {
    "entry": 15463,
@@ -92,8 +92,8 @@
    "lastRank": 9,
    "team": "ابو سهم",
    "manager": "mohannad Asiri",
-   "gw": 0,
-   "total": 1143
+   "gw": 10,
+   "total": 1153
   },
   {
    "entry": 52745,
@@ -101,8 +101,8 @@
    "lastRank": 11,
    "team": "Avengers",
    "manager": "Turki Mohammed",
-   "gw": 0,
-   "total": 1130
+   "gw": 14,
+   "total": 1144
   },
   {
    "entry": 21367,
@@ -114,8 +114,17 @@
    "total": 1110
   },
   {
-   "entry": 15386,
+   "entry": 12580,
    "rank": 13,
+   "lastRank": 15,
+   "team": "الساطي",
+   "manager": "hasan asiri",
+   "gw": 26,
+   "total": 1090
+  },
+  {
+   "entry": 15386,
+   "rank": 14,
    "lastRank": 13,
    "team": "☝️السعاطير☠️",
    "manager": "MOHAMMED ASLRL",
@@ -124,21 +133,12 @@
   },
   {
    "entry": 16508,
-   "rank": 14,
+   "rank": 15,
    "lastRank": 14,
    "team": "القوة العاشرة",
    "manager": "jaber assiri",
-   "gw": 0,
-   "total": 1076
-  },
-  {
-   "entry": 12580,
-   "rank": 15,
-   "lastRank": 15,
-   "team": "الساطي",
-   "manager": "hasan asiri",
-   "gw": 1,
-   "total": 1065
+   "gw": 9,
+   "total": 1085
   },
   {
    "entry": 45075,
@@ -146,8 +146,8 @@
    "lastRank": 16,
    "team": "العائدون من الموت",
    "manager": "علي زايد",
-   "gw": 1,
-   "total": 1040
+   "gw": 8,
+   "total": 1047
   },
   {
    "entry": 12525,
@@ -155,8 +155,8 @@
    "lastRank": 17,
    "team": "Anas ball",
    "manager": "Yahya Asiri",
-   "gw": 0,
-   "total": 1038
+   "gw": 5,
+   "total": 1043
   },
   {
    "entry": 15447,
@@ -164,8 +164,8 @@
    "lastRank": 18,
    "team": "Sharahili",
    "manager": "Sharahili Sharahili",
-   "gw": 0,
-   "total": 1023
+   "gw": 17,
+   "total": 1040
   },
   {
    "entry": 28276,
@@ -173,8 +173,8 @@
    "lastRank": 19,
    "team": "Rayan FC",
    "manager": "rayan Sap",
-   "gw": 4,
-   "total": 940
+   "gw": 16,
+   "total": 952
   },
   {
    "entry": 21311,
@@ -182,8 +182,8 @@
    "lastRank": 20,
    "team": "ابو نوره",
    "manager": "فرحان العنزي",
-   "gw": 0,
-   "total": 931
+   "gw": 4,
+   "total": 935
   },
   {
    "entry": 85456,
@@ -191,8 +191,8 @@
    "lastRank": 21,
    "team": "المونديالي ✨",
    "manager": "احنا الملوك ASLRL",
-   "gw": 0,
-   "total": 922
+   "gw": 5,
+   "total": 927
   }
  ],
  "newEntries": [],
@@ -203,9 +203,19 @@
    "pos": "مهاجم",
    "price": "12.3",
    "pts": 173,
-   "own": "47.5%",
+   "own": "47.6%",
    "goals": 20,
    "assists": 5
+  },
+  {
+   "name": "En-Nesyri",
+   "club": "الاتحاد",
+   "pos": "مهاجم",
+   "price": "8.5",
+   "pts": 122,
+   "own": "12.3%",
+   "goals": 14,
+   "assists": 2
   },
   {
    "name": "Ronaldo",
@@ -213,17 +223,7 @@
    "pos": "مهاجم",
    "price": "12.6",
    "pts": 127,
-   "own": "24.3%",
-   "goals": 13,
-   "assists": 1
-  },
-  {
-   "name": "En-Nesyri",
-   "club": "الاتحاد",
-   "pos": "مهاجم",
-   "price": "8.5",
-   "pts": 112,
-   "own": "12.2%",
+   "own": "24.4%",
    "goals": 13,
    "assists": 1
   },
@@ -233,7 +233,7 @@
    "pos": "مهاجم",
    "price": "10.6",
    "pts": 111,
-   "own": "31.0%",
+   "own": "31.1%",
    "goals": 11,
    "assists": 6
   },
@@ -242,7 +242,7 @@
    "club": "الخلود",
    "pos": "مهاجم",
    "price": "6.4",
-   "pts": 102,
+   "pts": 103,
    "own": "17.5%",
    "goals": 10,
    "assists": 3
@@ -263,7 +263,7 @@
    "pos": "خط وسط",
    "price": "11.8",
    "pts": 112,
-   "own": "27.9%",
+   "own": "27.8%",
    "goals": 9,
    "assists": 6
   },
@@ -322,10 +322,10 @@
    "club": "الاتحاد",
    "pos": "خط وسط",
    "price": "8.1",
-   "pts": 92,
-   "own": "18.8%",
+   "pts": 99,
+   "own": "18.9%",
    "goals": 7,
-   "assists": 5
+   "assists": 6
   },
   {
    "name": "Darwin Nunez",
@@ -343,7 +343,7 @@
    "pos": "مهاجم",
    "price": "7.0",
    "pts": 85,
-   "own": "21.1%",
+   "own": "21.0%",
    "goals": 7,
    "assists": 2
   },
@@ -353,7 +353,7 @@
    "pos": "مهاجم",
    "price": "4.7",
    "pts": 71,
-   "own": "27.5%",
+   "own": "27.4%",
    "goals": 7,
    "assists": 4
   },
@@ -392,10 +392,30 @@
    "club": "الخلود",
    "pos": "خط وسط",
    "price": "5.3",
-   "pts": 77,
+   "pts": 79,
    "own": "7.1%",
    "goals": 6,
    "assists": 4
+  },
+  {
+   "name": "Hamdallah",
+   "club": "التعاون",
+   "pos": "مهاجم",
+   "price": "7.8",
+   "pts": 71,
+   "own": "9.9%",
+   "goals": 6,
+   "assists": 1
+  },
+  {
+   "name": "Pululu",
+   "club": "الحزم",
+   "pos": "مهاجم",
+   "price": "5.2",
+   "pts": 66,
+   "own": "1.9%",
+   "goals": 6,
+   "assists": 1
   },
   {
    "name": "M. Al Shamat",
@@ -403,7 +423,7 @@
    "pos": "مدافع",
    "price": "7.0",
    "pts": 130,
-   "own": "46.7%",
+   "own": "46.6%",
    "goals": 5,
    "assists": 4
   },
@@ -426,26 +446,6 @@
    "own": "20.0%",
    "goals": 5,
    "assists": 2
-  },
-  {
-   "name": "Ângelo",
-   "club": "النصر",
-   "pos": "خط وسط",
-   "price": "6.3",
-   "pts": 94,
-   "own": "25.5%",
-   "goals": 5,
-   "assists": 6
-  },
-  {
-   "name": "Moura",
-   "club": "الفيحاء",
-   "pos": "خط وسط",
-   "price": "5.2",
-   "pts": 84,
-   "own": "5.2%",
-   "goals": 5,
-   "assists": 1
   }
  ],
  "assisters": [
@@ -465,7 +465,7 @@
    "pos": "مدافع",
    "price": "5.7",
    "pts": 138,
-   "own": "35.5%",
+   "own": "35.6%",
    "goals": 0,
    "assists": 10
   },
@@ -505,7 +505,7 @@
    "pos": "خط وسط",
    "price": "11.8",
    "pts": 112,
-   "own": "27.9%",
+   "own": "27.8%",
    "goals": 9,
    "assists": 6
   },
@@ -515,8 +515,18 @@
    "pos": "مهاجم",
    "price": "10.6",
    "pts": 111,
-   "own": "31.0%",
+   "own": "31.1%",
    "goals": 11,
+   "assists": 6
+  },
+  {
+   "name": "Bergwijn",
+   "club": "الاتحاد",
+   "pos": "خط وسط",
+   "price": "8.1",
+   "pts": 99,
+   "own": "18.9%",
+   "goals": 7,
    "assists": 6
   },
   {
@@ -525,7 +535,7 @@
    "pos": "خط وسط",
    "price": "6.3",
    "pts": 94,
-   "own": "25.5%",
+   "own": "25.4%",
    "goals": 5,
    "assists": 6
   },
@@ -535,7 +545,7 @@
    "pos": "خط وسط",
    "price": "7.5",
    "pts": 93,
-   "own": "9.2%",
+   "own": "9.1%",
    "goals": 4,
    "assists": 6
   },
@@ -544,8 +554,8 @@
    "club": "الاتفاق",
    "pos": "خط وسط",
    "price": "6.1",
-   "pts": 88,
-   "own": "14.0%",
+   "pts": 91,
+   "own": "14.1%",
    "goals": 3,
    "assists": 6
   },
@@ -585,7 +595,7 @@
    "pos": "مهاجم",
    "price": "12.3",
    "pts": 173,
-   "own": "47.5%",
+   "own": "47.6%",
    "goals": 20,
    "assists": 5
   },
@@ -595,18 +605,18 @@
    "pos": "خط وسط",
    "price": "5.6",
    "pts": 95,
-   "own": "4.9%",
+   "own": "5.0%",
    "goals": 1,
    "assists": 5
   },
   {
-   "name": "Bergwijn",
-   "club": "الاتحاد",
+   "name": "Sakala",
+   "club": "الفيحاء",
    "pos": "خط وسط",
-   "price": "8.1",
-   "pts": 92,
-   "own": "18.8%",
-   "goals": 7,
+   "price": "6.8",
+   "pts": 75,
+   "own": "2.7%",
+   "goals": 4,
    "assists": 5
   },
   {
@@ -617,16 +627,6 @@
    "pts": 71,
    "own": "2.8%",
    "goals": 5,
-   "assists": 5
-  },
-  {
-   "name": "Sakala",
-   "club": "الفيحاء",
-   "pos": "خط وسط",
-   "price": "6.8",
-   "pts": 68,
-   "own": "2.7%",
-   "goals": 3,
    "assists": 5
   },
   {
@@ -657,7 +657,7 @@
    "pos": "مهاجم",
    "price": "12.3",
    "pts": 173,
-   "own": "47.5%",
+   "own": "47.6%",
    "goals": 20,
    "assists": 5
   },
@@ -667,7 +667,7 @@
    "pos": "مدافع",
    "price": "5.7",
    "pts": 138,
-   "own": "35.5%",
+   "own": "35.6%",
    "goals": 0,
    "assists": 10
   },
@@ -677,7 +677,7 @@
    "pos": "مدافع",
    "price": "7.0",
    "pts": 130,
-   "own": "46.7%",
+   "own": "46.6%",
    "goals": 5,
    "assists": 4
   },
@@ -697,7 +697,7 @@
    "pos": "مهاجم",
    "price": "12.6",
    "pts": 127,
-   "own": "24.3%",
+   "own": "24.4%",
    "goals": 13,
    "assists": 1
   },
@@ -722,6 +722,16 @@
    "assists": 6
   },
   {
+   "name": "En-Nesyri",
+   "club": "الاتحاد",
+   "pos": "مهاجم",
+   "price": "8.5",
+   "pts": 122,
+   "own": "12.3%",
+   "goals": 14,
+   "assists": 2
+  },
+  {
    "name": "Reijnders",
    "club": "القـادسيـة",
    "pos": "خط وسط",
@@ -732,22 +742,12 @@
    "assists": 3
   },
   {
-   "name": "En-Nesyri",
-   "club": "الاتحاد",
-   "pos": "مهاجم",
-   "price": "8.5",
-   "pts": 112,
-   "own": "12.2%",
-   "goals": 13,
-   "assists": 1
-  },
-  {
    "name": "Quinones",
    "club": "القـادسيـة",
    "pos": "خط وسط",
    "price": "11.8",
    "pts": 112,
-   "own": "27.9%",
+   "own": "27.8%",
    "goals": 9,
    "assists": 6
   },
@@ -757,7 +757,7 @@
    "pos": "مهاجم",
    "price": "10.6",
    "pts": 111,
-   "own": "31.0%",
+   "own": "31.1%",
    "goals": 11,
    "assists": 6
   },
@@ -786,10 +786,30 @@
    "club": "الخلود",
    "pos": "مهاجم",
    "price": "6.4",
-   "pts": 102,
+   "pts": 103,
    "own": "17.5%",
    "goals": 10,
    "assists": 3
+  },
+  {
+   "name": "Bergwijn",
+   "club": "الاتحاد",
+   "pos": "خط وسط",
+   "price": "8.1",
+   "pts": 99,
+   "own": "18.9%",
+   "goals": 7,
+   "assists": 6
+  },
+  {
+   "name": "Mailson",
+   "club": "التعاون",
+   "pos": "حارس المرمي",
+   "price": "5.2",
+   "pts": 99,
+   "own": "22.2%",
+   "goals": 0,
+   "assists": 0
   },
   {
    "name": "Joao Felix",
@@ -802,14 +822,14 @@
    "assists": 12
   },
   {
-   "name": "Mailson",
-   "club": "التعاون",
-   "pos": "حارس المرمي",
-   "price": "5.2",
+   "name": "Khateeb",
+   "club": "الاتفاق",
+   "pos": "مدافع",
+   "price": "4.9",
    "pts": 97,
-   "own": "22.2%",
-   "goals": 0,
-   "assists": 0
+   "own": "15.4%",
+   "goals": 2,
+   "assists": 1
   },
   {
    "name": "Sarr",
@@ -822,33 +842,13 @@
    "assists": 0
   },
   {
-   "name": "Adli",
-   "club": "الشباب",
-   "pos": "خط وسط",
-   "price": "5.6",
-   "pts": 95,
-   "own": "4.9%",
-   "goals": 1,
-   "assists": 5
-  },
-  {
-   "name": "Koulibaly",
-   "club": "الهلال",
+   "name": "Danilo Pereira",
+   "club": "الاتحاد",
    "pos": "مدافع",
-   "price": "5.1",
-   "pts": 94,
-   "own": "18.5%",
+   "price": "6.1",
+   "pts": 96,
+   "own": "20.1%",
    "goals": 0,
-   "assists": 1
-  },
-  {
-   "name": "Khateeb",
-   "club": "الاتفاق",
-   "pos": "مدافع",
-   "price": "4.9",
-   "pts": 94,
-   "own": "15.4%",
-   "goals": 2,
    "assists": 1
   }
  ],
@@ -1477,6 +1477,13 @@
    "back": "0% جاهزية"
   },
   {
+   "name": "Mosquera",
+   "club": "الفيحاء",
+   "status": "ban",
+   "detail": "موقوف عن الجولة الـ18",
+   "back": "0% جاهزية"
+  },
+  {
    "name": "M. Al Qahtani",
    "club": "القـادسيـة",
    "status": "ban",
@@ -1498,6 +1505,13 @@
    "back": "50% جاهزية"
   },
   {
+   "name": "Mukhtar",
+   "club": "الاتحاد",
+   "status": "doubt",
+   "detail": "مشكوك في مشاركته",
+   "back": "50% جاهزية"
+  },
+  {
    "name": "S. Al Mosa",
    "club": "الاتحاد",
    "status": "doubt",
@@ -1506,13 +1520,6 @@
   },
   {
    "name": "Kadish",
-   "club": "الاتحاد",
-   "status": "doubt",
-   "detail": "مشكوك في مشاركته",
-   "back": "50% جاهزية"
-  },
-  {
-   "name": "Ríos",
    "club": "الاتحاد",
    "status": "doubt",
    "detail": "مشكوك في مشاركته",
@@ -1598,6 +1605,13 @@
   {
    "name": "Sorriso",
    "club": "الفتح",
+   "status": "doubt",
+   "detail": "مشكوك في مشاركته",
+   "back": "50% جاهزية"
+  },
+  {
+   "name": "Colley",
+   "club": "الفيحاء",
    "status": "doubt",
    "detail": "مشكوك في مشاركته",
    "back": "50% جاهزية"
@@ -2318,8 +2332,8 @@
   },
   {
    "date": "الجولة 17",
-   "title": "متوسط النقاط 1 وأعلى نتيجة 25",
-   "body": "تصدّر دورينا «العالمي 777» بـ 1464 نقطة."
+   "title": "متوسط النقاط 10 وأعلى نتيجة 62",
+   "body": "تصدّر دورينا «العالمي 777» بـ 1474 نقطة."
   },
   {
    "date": "الجولة 17",
@@ -2338,8 +2352,8 @@
   },
   {
    "date": "إيقافات",
-   "title": "7 لاعبين موقوفين",
-   "body": "Toney (الأهلي)، F. Al Ghamdi (التعاون)، Basaam (التعاون)، M. Kanaba (الخليج)، E. Millot (الدرعية)، Al Abdulwahed (الفتح)، M. Al Qahtani (القـادسيـة)."
+   "title": "8 لاعبين موقوفين",
+   "body": "Toney (الأهلي)، F. Al Ghamdi (التعاون)، Basaam (التعاون)، M. Kanaba (الخليج)، E. Millot (الدرعية)، Al Abdulwahed (الفتح)، Mosquera (الفيحاء)، M. Al Qahtani (القـادسيـة)."
   }
  ]
 }
