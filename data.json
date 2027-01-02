@@ -1,7 +1,7 @@
 {
  "league": "مبعتش وإخوانه لا مكان للضعفاء",
  "gameweek": 17,
- "updated": "02‏/01‏/2027، 8:35 ص",
+ "updated": "02‏/01‏/2027، 4:19 م",
  "sourceUrl": "https://fantasy.spl.com.sa/leagues/1393/standings/c",
  "deadline": "2027-01-07T13:30:00Z",
  "standings": [
@@ -11,8 +11,8 @@
    "lastRank": 1,
    "team": "العالمي 777",
    "manager": "ثامر محمد",
-   "gw": 29,
-   "total": 1493
+   "gw": 30,
+   "total": 1494
   },
   {
    "entry": 56753,
@@ -92,8 +92,8 @@
    "lastRank": 9,
    "team": "ابو سهم",
    "manager": "mohannad Asiri",
-   "gw": 38,
-   "total": 1181
+   "gw": 39,
+   "total": 1182
   },
   {
    "entry": 52745,
@@ -213,7 +213,7 @@
    "pos": "مهاجم",
    "price": "8.5",
    "pts": 122,
-   "own": "12.5%",
+   "own": "12.6%",
    "goals": 14,
    "assists": 2
   },
@@ -263,7 +263,7 @@
    "pos": "خط وسط",
    "price": "11.8",
    "pts": 112,
-   "own": "27.7%",
+   "own": "27.6%",
    "goals": 9,
    "assists": 6
   },
@@ -373,7 +373,7 @@
    "pos": "خط وسط",
    "price": "6.2",
    "pts": 110,
-   "own": "5.2%",
+   "own": "5.3%",
    "goals": 6,
    "assists": 2
   },
@@ -515,7 +515,7 @@
    "pos": "خط وسط",
    "price": "11.8",
    "pts": 112,
-   "own": "27.7%",
+   "own": "27.6%",
    "goals": 9,
    "assists": 6
   },
@@ -727,7 +727,7 @@
    "pos": "مهاجم",
    "price": "8.5",
    "pts": 122,
-   "own": "12.5%",
+   "own": "12.6%",
    "goals": 14,
    "assists": 2
   },
@@ -757,7 +757,7 @@
    "pos": "خط وسط",
    "price": "11.8",
    "pts": 112,
-   "own": "27.7%",
+   "own": "27.6%",
    "goals": 9,
    "assists": 6
   },
@@ -767,7 +767,7 @@
    "pos": "خط وسط",
    "price": "6.2",
    "pts": 110,
-   "own": "5.2%",
+   "own": "5.3%",
    "goals": 6,
    "assists": 2
   },
@@ -782,6 +782,16 @@
    "assists": 2
   },
   {
+   "name": "Koulibaly",
+   "club": "الهلال",
+   "pos": "مدافع",
+   "price": "5.1",
+   "pts": 103,
+   "own": "18.5%",
+   "goals": 0,
+   "assists": 1
+  },
+  {
    "name": "Domingues",
    "club": "الخلود",
    "pos": "مهاجم",
@@ -790,16 +800,6 @@
    "own": "17.4%",
    "goals": 10,
    "assists": 3
-  },
-  {
-   "name": "Koulibaly",
-   "club": "الهلال",
-   "pos": "مدافع",
-   "price": "5.1",
-   "pts": 102,
-   "own": "18.5%",
-   "goals": 0,
-   "assists": 1
   },
   {
    "name": "Summerville",
@@ -817,7 +817,7 @@
    "pos": "مدافع",
    "price": "5.1",
    "pts": 100,
-   "own": "10.2%",
+   "own": "10.3%",
    "goals": 0,
    "assists": 1
   },
@@ -1442,10 +1442,10 @@
    "back": "0% جاهزية"
   },
   {
-   "name": "Toney",
+   "name": "Atangana",
    "club": "الأهلي",
    "status": "ban",
-   "detail": "موقوف عن الجولة الـ17",
+   "detail": "موقوف عن الجولة الـ18",
    "back": "0% جاهزية"
   },
   {
@@ -1463,13 +1463,6 @@
    "back": "0% جاهزية"
   },
   {
-   "name": "Al Abdulwahed",
-   "club": "الفتح",
-   "status": "ban",
-   "detail": "موقوف عن الجولة الـ17",
-   "back": "0% جاهزية"
-  },
-  {
    "name": "Mosquera",
    "club": "الفيحاء",
    "status": "ban",
@@ -1481,6 +1474,20 @@
    "club": "القـادسيـة",
    "status": "ban",
    "detail": "موقوف عن الجولة الـ17",
+   "back": "0% جاهزية"
+  },
+  {
+   "name": "Joao Felix",
+   "club": "النصر",
+   "status": "ban",
+   "detail": "موقوف عن الجولة الـ18",
+   "back": "0% جاهزية"
+  },
+  {
+   "name": "Malik",
+   "club": "نيوم",
+   "status": "ban",
+   "detail": "موقوف عن الجولة الـ18",
    "back": "0% جاهزية"
   },
   {
@@ -1535,6 +1542,13 @@
   {
    "name": "T. Haji",
    "club": "الاتفاق",
+   "status": "doubt",
+   "detail": "مشكوك في مشاركته",
+   "back": "50% جاهزية"
+  },
+  {
+   "name": "Galeno",
+   "club": "الأهلي",
    "status": "doubt",
    "detail": "مشكوك في مشاركته",
    "back": "50% جاهزية"
@@ -1603,6 +1617,13 @@
    "back": "50% جاهزية"
   },
   {
+   "name": "Batna",
+   "club": "الفتح",
+   "status": "doubt",
+   "detail": "مشكوك في مشاركته",
+   "back": "50% جاهزية"
+  },
+  {
    "name": "Haraslín",
    "club": "الفتح",
    "status": "doubt",
@@ -1660,13 +1681,6 @@
   },
   {
    "name": "Pacheco",
-   "club": "الفيصلي",
-   "status": "doubt",
-   "detail": "مشكوك في مشاركته",
-   "back": "50% جاهزية"
-  },
-  {
-   "name": "Girotto",
    "club": "الفيصلي",
    "status": "doubt",
    "detail": "مشكوك في مشاركته",
@@ -1737,6 +1751,13 @@
   },
   {
    "name": "Yusuf",
+   "club": "الهلال",
+   "status": "doubt",
+   "detail": "مشكوك في مشاركته",
+   "back": "50% جاهزية"
+  },
+  {
+   "name": "Martinelli",
    "club": "الهلال",
    "status": "doubt",
    "detail": "مشكوك في مشاركته",
@@ -2339,8 +2360,8 @@
   },
   {
    "date": "الجولة 17",
-   "title": "متوسط النقاط 28 وأعلى نتيجة 87",
-   "body": "تصدّر دورينا «العالمي 777» بـ 1493 نقطة."
+   "title": "متوسط النقاط 29 وأعلى نتيجة 88",
+   "body": "تصدّر دورينا «العالمي 777» بـ 1494 نقطة."
   },
   {
    "date": "الجولة 17",
@@ -2359,8 +2380,8 @@
   },
   {
    "date": "إيقافات",
-   "title": "7 لاعبين موقوفين",
-   "body": "Ilenikhena (الاتحاد)، Toney (الأهلي)، M. Kanaba (الخليج)، E. Millot (الدرعية)، Al Abdulwahed (الفتح)، Mosquera (الفيحاء)، M. Al Qahtani (القـادسيـة)."
+   "title": "8 لاعبين موقوفين",
+   "body": "Ilenikhena (الاتحاد)، Atangana (الأهلي)، M. Kanaba (الخليج)، E. Millot (الدرعية)، Mosquera (الفيحاء)، M. Al Qahtani (القـادسيـة)، Joao Felix (النصر)، Malik (نيوم)."
   }
  ]
 }
